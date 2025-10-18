@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>calculator</title>
+</head>
+<style>
+    html {
+        text-align: center;
+    }
+
+    body {
+
+        margin-top: 40px;
+        text-align: center;
+        border: 5px solid grey;
+        display: inline-block;
+        padding: 20px;
+        height: 500px;
+        width: 300px;
+        border-radius: 50px;
+    }
+
+    p {
+        width: 250px;
+        height: 60px;
+        margin: auto;
+        border: 1px solid black;
+         background-color: aliceblue;
+        text-align: right;
+        padding: 10px;
+        font-size: 20px;
+        border-radius: 10px;
+    }
+
+    div {
+        margin-top: 10px;
+    }
+
+    input {
+        font-size: 20px;
+        margin: 10px;
+        font-weight: bolder;
+        border: 1px solid black;
+        cursor: pointer;
+        height: 50px;
+        width: 50px;
+        background-color: aliceblue;
+        border-radius: 10px;
+
+    }
+
+    #btne {
+        background-color: rgb(159, 239, 151);
+    }
+
+    #btnc {
+        background-color: rgb(230, 85, 114);
+    }
+
+    h2 {
+        font-family: Verdana, Geneva, Tahoma, sans-serif;
+    }
+</style>
+
+<body>
+    <h2>CALCULATOR</h2>
+    <p></p>
+    <div>
+        <input type="button" value="1" name="" id="">
+        <input type="button" value="2" name="" id="">
+        <input type="button" value="3" name="" id="">
+        <input type="button" value="+" name="" id="">
+    </div>
+    <div>
+        <input type="button" value="4" name="" id="">
+        <input type="button" value="5" name="" id="">
+        <input type="button" value="6" name="" id="">
+        <input type="button" value="-" name="" id="">
+    </div>
+    <div>
+        <input type="button" value="7" name="" id="">
+        <input type="button" value="8" name="" id="">
+        <input type="button" value="9" name="" id="">
+        <input type="button" value="*" name="" id="">
+    </div>
+    <div>
+        <input type="button" value="0" name="" id="">
+        <input type="button" value="/" name="" id="">
+        <input type="button" value="C" name="" id="btnc">
+        <input type="button" value="=" name="" id="btne">
+    </div>
+
+    <script>
+        let output = document.getElementsByTagName("p")[0]
+        let inp = document.getElementsByTagName("input")
+
+        //      output.innerText = inp[0].value
+
+        let inputhandler = function () {
+            output.innerText += inp[0].value
+        }
+
+        inp[0].addEventListener("click", inputhandler)
+
+        inp[1].addEventListener("click", () => {
+            output.innerText += inp[1].value
+        })
+
+        inp[2].addEventListener("click", () => {
+            output.innerText += inp[2].value
+        })
+
+        inp[3].addEventListener("click", () => {
+            output.innerText += inp[3].value
+        })
+
+        inp[4].addEventListener("click", () => {
+            output.innerText += inp[4].value
+        })
+
+        inp[5].addEventListener("click", () => {
+            output.innerText += inp[5].value
+        })
+
+        inp[6].addEventListener("click", () => {
+            output.innerText += inp[6].value
+        })
+
+        inp[7].addEventListener("click", () => {
+            output.innerText += inp[7].value
+        })
+
+        inp[8].addEventListener("click", () => {
+            output.innerText += inp[8].value
+        })
+
+        inp[9].addEventListener("click", () => {
+            output.innerText += inp[9].value
+        })
+
+        inp[10].addEventListener("click", () => {
+            output.innerText += inp[10].value
+        })
+
+        inp[11].addEventListener("click", () => {
+            output.innerText += inp[11].value
+        })
+
+        inp[12].addEventListener("click", () => {
+            output.innerText += inp[12].value
+        })
+
+        inp[13].addEventListener("click", () => {
+            output.innerText += inp[13].value
+        })
+
+        inp[14].addEventListener("click", () => {
+            output.innerText = ""
+        })
+
+        inp[15].addEventListener("click", () => {
+            let print = output.textContent
+            console.log(print);
+            //console.log(document.getElementsByTagName("h1")[0].textContent);
+            output.innerText = eval(print)
+        })
+    </script>
+</body>
+
+</html>
